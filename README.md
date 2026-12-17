@@ -70,7 +70,7 @@ The objective is to transform raw e-commerce data into structured, analysis-read
 
 Provides an overview of business performance, including total revenue, orders, average order value, payment methods and monthly revenue trends.
 
-![Executive Dashboard](Screenshots/Executive Overview.PNG)
+![Executive Overview](Screenshots/Executive Overview.PNG)
 
 ### 2. Logistics & Delivery Performance
 
