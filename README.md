@@ -70,19 +70,19 @@ The objective is to transform raw e-commerce data into structured, analysis-read
 
 Provides an overview of business performance, including total revenue, orders, average order value, payment methods and monthly revenue trends.
 
-![Executive Overview](Screenshots/Executive Overview.PNG)
+![Executive Overview](Screenshots/Executive.PNG)
 
 ### 2. Logistics & Delivery Performance
 
 Analyses delivery efficiency by comparing actual and estimated delivery times, dispatch performance and order status.
 
-![Logistics Dashboard](Screenshots/Logistics & Delivery Performance.png)
+![Logistics Dashboard](Screenshots/Logistics&Delivery.png)
 
 ### 3. Customer, Product & Seller Insights
 
 Provides insights into customer behaviour, product category performance, seller contributions and customer review ratings.
 
-![Customer Product Seller Dashboard](Screenshots/Customer, Product & Seller Insights.png)
+![Customer Product Seller Dashboard](Screenshots/Customer,Product&SellerInsights.png)
 
 ### 4. Data Model
 
