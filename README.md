@@ -76,13 +76,13 @@ Provides an overview of business performance, including total revenue, orders, a
 
 Analyses delivery efficiency by comparing actual and estimated delivery times, dispatch performance and order status.
 
-![Logistics Dashboard](Screenshots/Logistics & Delivery Performance.PNG)
+![Logistics Dashboard](Screenshots/Logistics & Delivery Performance.png)
 
 ### 3. Customer, Product & Seller Insights
 
 Provides insights into customer behaviour, product category performance, seller contributions and customer review ratings.
 
-![Customer Product Seller Dashboard](Screenshots/Customer, Product & Seller Insights.PNG)
+![Customer Product Seller Dashboard](Screenshots/Customer, Product & Seller Insights.png)
 
 ### 4. Data Model
 
