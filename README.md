@@ -88,7 +88,7 @@ Provides insights into customer behaviour, product category performance, seller 
 
 Shows the relationships between Olist datasets and the data model used for Power BI analysis.
 
-![Olist Data Model](Screenshots/DataModel.png)
+![Olist Data Model](Screenshots/DataModel.jpeg)
 
 ---
 
