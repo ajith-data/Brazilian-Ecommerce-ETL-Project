@@ -82,7 +82,7 @@ Analyses delivery efficiency by comparing actual and estimated delivery times, d
 
 Provides insights into customer behaviour, product category performance, seller contributions and customer review ratings.
 
-![Customer Product Seller Dashboard](Screenshots/Customer,Product&SellerInsights.png)
+![Customer Product Seller Dashboard](Screenshots/Customer&Product.png)
 
 ### 4. Data Model
 
